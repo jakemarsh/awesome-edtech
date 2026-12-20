@@ -63,6 +63,7 @@ Tools that support communication, collaboration, and engagement in learning envi
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
+- [Remarkwell for Google Docs](https://addons.greatwork.company/voice-notes) - Remarkwell records voice feedback in a Google Docs sidebar and inserts a play link at your cursor. Clips save to your own Google Drive.
 - [Slack](https://slack.com/) — Communication platform used for collaboration in educational and training contexts.
 - [Wooclap](https://www.wooclap.com/) — Interactive platform for real-time student participation through questions, polls, and quizzes.
 
