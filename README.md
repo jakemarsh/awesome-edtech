@@ -26,6 +26,7 @@ Tools and platforms for quizzes, exams, and measuring learner performance.
 - [ExamSoft](https://examsoft.com/) — Assessment platform for secure testing and analytics.
 - [Gradescope](https://www.gradescope.com/) — Assessment and grading platform for assignments and exams.
 - [Kahoot!](https://kahoot.com/) — Game-based learning and assessment platform.
+- [Quizferry for Google Forms](https://addons.greatwork.company/forms-from-bank) - Quizferry turns a question bank sheet, a Google Doc or pasted text into a Google Forms quiz with answer keys and points.
 - [Quizizz](https://quizizz.com/) — Interactive quizzes and assessment platform for classrooms.
 
 ## Content Creation & Authoring
