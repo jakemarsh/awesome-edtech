@@ -65,6 +65,7 @@ Tools that support communication, collaboration, and engagement in learning envi
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
 - [Slack](https://slack.com/) — Communication platform used for collaboration in educational and training contexts.
 - [Wooclap](https://www.wooclap.com/) — Interactive platform for real-time student participation through questions, polls, and quizzes.
+- [Wordgust for Google Docs](https://addons.greatwork.company/word-cloud) - Make a word cloud from a whole Google Doc, one tab or selected text. Keep phrases together, pick colors and export PNG or SVG.
 
 ## Virtual Classrooms & Video Learning
 
