@@ -62,6 +62,7 @@ Tools that support communication, collaboration, and engagement in learning envi
 
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
+- [Optiseek for Google Sheets](https://addons.greatwork.company/sheets-stats-solver) - Regression, t-tests, ANOVA, Solver and Goal Seek in Google Sheets, with results laid out the way Excel lays them out.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
 - [Slack](https://slack.com/) — Communication platform used for collaboration in educational and training contexts.
 - [Wooclap](https://www.wooclap.com/) — Interactive platform for real-time student participation through questions, polls, and quizzes.
