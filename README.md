@@ -62,6 +62,7 @@ Tools that support communication, collaboration, and engagement in learning envi
 
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
+- [Outdeck for Google Docs](https://addons.greatwork.company/docs-to-slides) - Write the lesson, talk or report once in Google Docs, and let the Slides deck follow your headings and stay in step when you edit.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
 - [Slack](https://slack.com/) — Communication platform used for collaboration in educational and training contexts.
 - [Wooclap](https://www.wooclap.com/) — Interactive platform for real-time student participation through questions, polls, and quizzes.
