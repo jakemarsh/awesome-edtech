@@ -64,6 +64,7 @@ Platforms providing courses, tutorials, and structured learning experiences.
 Tools that support communication, collaboration, and engagement in learning environments.
 
 - [ClassDojo](https://www.classdojo.com/) — Classroom communication and engagement platform.
+- [Deckwrench for Google Slides](https://addons.greatwork.company/slides-power-tools) - The Google Slides add-on that does the slide chores one slide at a time never should: restyle, align, send and export, with Preview and Undo.
 - [Microsoft Teams for Education](https://www.microsoft.com/en-us/education/products/teams) — Collaboration platform for students and educators.
 - [Padlet](https://padlet.com/) — Collaborative workspace for sharing ideas and content.
 - [Slack](https://slack.com/) — Communication platform used for collaboration in educational and training contexts.
